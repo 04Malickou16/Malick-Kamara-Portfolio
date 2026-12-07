@@ -477,9 +477,9 @@
           <li><a href="https://www.inoreader.com/stream/user/1004343383/tag/Hausse%20des%20licences%20VMware%20et%20migration%20vers%20Proxm/view/html?cs=m" target="_blank" rel="noopener">Démonstration de mon RSS</a></li>
 
           
-        <div class="about-photo">
-          <img src="photo-article1.jpg" alt="Malick Kamara" class="photo">
-        </div>
+        <figure class="capture-a4">
+          <img src="photo-article2.jpg" alt="Capture Inoreader : VMware vSphere Express pour les PME (it-connect.fr)" loading="lazy">
+        </figure>
         
           
             <p>Début novembre 2026, Broadcom lance VMware vSphere Express, une offre de virtualisation simplifiée destinée aux PME, dont beaucoup se tournent vers Proxmox ou XCP-ng. Elle repose sur vSphere 9 et comprend l'hyperviseur ESX et vCenter Standard, avec vMotion, la haute disponibilité, le commutateur distribué et la prise en charge du TPM 2.0. Plusieurs fonctions avancées sont absentes, comme DRS ou SR-IOV, et chaque instance se gère séparément.L'offre est unique : une licence de 128 cœurs valable un an, limitée à un lot par client final, payée en entier même si l'infrastructure en utilise moins. Broadcom ne publie pas de tarif ; chez les revendeurs, on relève environ 9 600 dollars aux États-Unis et 9 631,77 € HT en Europe. Les nouveaux clients y ont accès, tandis que pour les clients existants, c'est Broadcom qui choisit.Pour une PME de 64 cœurs, l'auteur calcule environ 150 € HT par cœur réellement utilisé, contre 2 200 € HT par an pour 4 sockets en abonnement Proxmox VE Standard. Il rappelle aussi que le minimum de 72 cœurs, annoncé en 2025, n'a finalement pas été appliqué : le seuil est resté à 16 cœurs. En Europe, vSphere 8 reste en vente jusqu'au 31 octobre 2027.</p>
@@ -487,9 +487,9 @@
             </p>
 
             
-        <div class="about-photo">
-          <img src="photo-article2.jpg" alt="Malick Kamara" class="photo">
-        </div>
+        <figure class="capture-a4">
+          <img src="photo-article1.jpg" alt="Capture Inoreader : failles critiques VMware vCenter et ESX (it-connect.fr)" loading="lazy">
+        </figure>
    
           
             <p>Le 24 novembre 2026, Broadcom publie un bulletin de sécurité qui corrige 23 vulnérabilités dans ESX, vCenter, Workstation, Fusion, les VMware Tools et Avi Load Balancer. Quatre sont critiques selon l'éditeur, dont trois avec un score CVSS de 9,8 sur 10. Ce bulletin arrive cinq jours après la faille zero-day CVE-2026-123890 de vCenter, exploitée depuis début septembre 2026 par le groupe ARMORY CASTLE, d'après Mandiant.La CVE-2026-123903 touche le service d'annuaire de vCenter : un attaquant qui peut joindre le serveur sur le réseau contourne l'authentification, sans compte. Broadcom précise qu'elle est distincte de la CVE-2026-123890. C'est la troisième faille critique de contournement d'authentification corrigée dans ce composant depuis fin juillet 2026.Deux autres failles critiques touchent l'hyperviseur ESX (CVE-2026-123910 et CVE-2026-123911) et permettent d'exécuter du code sur l'hôte avec un simple accès réseau. Broadcom ne propose pas de contournement officiel pour la plupart des failles : la solution est d'installer les versions corrigées. Pour ESX 8.0, une mesure temporaire limite l'accès au port 9080 à l'adresse IP du vCenter. Aucune exploitation de ces failles n'est signalée à ce jour.
@@ -498,9 +498,9 @@
 
 
               
-        <div class="about-photo">
-          <img src="photo-article3.jpg" alt="Malick Kamara" class="photo">
-        </div>
+        <figure class="capture-a4">
+          <img src="photo-article3.jpg" alt="Capture Inoreader : Proxmox VE et Everpure FlashArray (Proxmox.com)" loading="lazy">
+        </figure>
         
           
             <p>Le 5 novembre 2026, Proxmox Server Solutions annonce qu'Everpure rejoint son écosystème comme fournisseur officiel de solutions. Proxmox VE est pris en charge sur toute la famille de baies de stockage tout-flash Everpure FlashArray, utilisée comme stockage partagé pour les clusters via iSCSI, Fibre Channel, NVMe/TCP ou NFS.La haute disponibilité et la migration à chaud des machines virtuelles fonctionnent avec ce stockage, sans copier les disques entre les nœuds. Les clients qui ont déjà une baie FlashArray peuvent adopter Proxmox VE sans remplacer leur stockage, ce que l'éditeur présente comme une réduction du risque de migration.Proxmox annonce plus de 2,3 millions d'hôtes dans le monde et plus de 60 000 entreprises avec un contrat de support actif. Il s'agit d'un communiqué de l'éditeur : ces chiffres n'ont pas été recoupés.

@@ -610,3 +610,25 @@ table.cov-table td:not(:first-child) { text-align: center; color: var(--text-mut
   padding-top: 20px;
   border-top: 1px solid var(--border);
 }
+
+/* ===== Captures de veille au format A4 ===== */
+.capture-a4 {
+  width: 100%;
+  max-width: 210mm;          /* largeur d'une feuille A4 */
+  margin: 20px auto;
+  padding: 8mm;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.18);
+  box-sizing: border-box;
+}
+.capture-a4 img {
+  display: block;
+  width: 100%;
+  height: auto;              /* proportions d'origine, pas de recadrage */
+  object-fit: contain;
+}
+@media print {
+  .capture-a4 { box-shadow: none; page-break-inside: avoid; }
+}
