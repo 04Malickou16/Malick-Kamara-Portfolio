@@ -291,7 +291,7 @@
       <div class="fiche-card">
         <h4>Fiche de réalisation n°2 — <em>Mise en place d'un serveur web</em></h4>
         <dl class="fiche-fields">
-          <div class="fiche-row"><dt>Date / période</dt><dd>17 septembre au 24 septembre</dd></div>
+          <div class="fiche-row"><dt>Date / période</dt><dd>17 septembre au 24 septembre 2026</dd></div>
           <div class="fiche-row"><dt>Contexte de l'organisation</dt><dd>Création d'un serveur web dans l'optique de l'intégrer à d'autres projets, telle que la mise en place d'un service Zabbix chargé de le surveiller.</dd></div>
           <div class="fiche-row"><dt>Besoin / problématique</dt><dd>Utiliser et créer une VM sur VirtualBox afin d'installer le serveur web, et éviter toute conséquence sur l'ordinateur en cas de problème.</dd></div>
           <div class="fiche-row"><dt>Objectif</dt><dd>Mise en place d'un serveur web, avec réalisation de tests.</dd></div>
@@ -312,7 +312,7 @@
       <div class="fiche-card">
         <h4>Fiche de réalisation n°3 — <em>Déploiement d'un domaine Active Directory</em></h4>
         <dl class="fiche-fields">
-          <div class="fiche-row"><dt>Date / période</dt><dd class="todo">À compléter</dd></div>
+          <div class="fiche-row"><dt>Date / période</dt><dd class="todo">4 avril 2026</dd></div>
           <div class="fiche-row"><dt>Contexte de l'organisation</dt><dd>Mise en situation professionnelle : technicien systèmes au sein de l'ESN Mediasys Solutions. Le client, le Groupe Altéa, ouvre une nouvelle agence et demande une infrastructure fiable, sécurisée et évolutive. Intervention à distance sur un serveur vierge, avec des contraintes de temps et des demandes transmises sous forme de tickets.</dd></div>
           <div class="fiche-row"><dt>Besoin / problématique</dt><dd>La nouvelle agence n'a aucune gestion centralisée : pas d'annuaire, pas de comptes utilisateurs, pas de droits différenciés sur les dossiers partagés et aucune politique de mot de passe. Chaque poste devrait être administré individuellement, ce qui n'est pas tenable à mesure que l'agence grandit.</dd></div>
           <div class="fiche-row"><dt>Objectif</dt><dd>Mettre en service un contrôleur de domaine, structurer l'annuaire par service, sécuriser les ressources partagées et industrialiser la configuration des postes par stratégie de groupe.</dd></div>
@@ -328,35 +328,35 @@
               <li><strong>Ticket 5 — Support utilisateur</strong><br>Mappage automatique d'un lecteur réseau pour le service commercial.</li>
             </ol>
           </dd></div>
-          <div class="fiche-row"><dt>Difficulté principale</dt><dd class="todo">À compléter : la difficulté réellement rencontrée pendant la mission</dd></div>
+          <div class="fiche-row"><dt>Difficulté principale</dt><dd class="todo">Appliquer les droits par groupe et non par utilisateur, avec l'héritage désactivé sur le dossier partagé, pour que les autres services n'y accèdent pas.</dd></div>
           <div class="fiche-row"><dt>Diagnostic / raisonnement</dt><dd>Traitement des demandes dans l'ordre de priorité imposé par le client, en commençant par la mise en service, puisque aucun des autres tickets ne peut être traité sans contrôleur de domaine fonctionnel. Les droits sont ensuite attribués à des groupes plutôt qu'à des utilisateurs, afin que l'arrivée d'un nouveau salarié ne demande qu'un ajout au groupe.</dd></div>
           <div class="fiche-row"><dt>Solution mise en œuvre</dt><dd>Un domaine unique altea.local, un annuaire structuré en unités d'organisation par service, des droits portés par les groupes, et une GPO appliquée au niveau du domaine pour la politique de mot de passe et le verrouillage de session.</dd></div>
           <div class="fiche-row"><dt>Tests réalisés</dt><dd>Ouverture de session d'un compte du domaine depuis le poste client, résolution DNS du domaine, vérification des accès au dossier partagé avec un compte autorisé puis non autorisé, contrôle de l'application de la GPO et vérification de la présence du lecteur réseau mappé à l'ouverture de session.</dd></div>
           <div class="fiche-row"><dt>Résultats obtenus</dt><dd>Domaine altea.local opérationnel, postes intégrés, droits différenciés effectifs et politique de sécurité appliquée automatiquement à l'ouverture de session.</dd></div>
           <div class="fiche-row"><dt>Documentation produite</dt><dd class="todo">À compléter : procédure de déploiement à ajouter dans la section Documentation</dd></div>
           <div class="fiche-row"><dt>Compétences mobilisées</dt><dd>C1 — Gérer le patrimoine informatique · C2 — Répondre aux incidents et aux demandes d'assistance · C4 — Travailler en mode projet · C5 — Mettre à disposition des utilisateurs un service informatique</dd></div>
-          <div class="fiche-row"><dt>Bilan</dt><dd class="todo">À compléter : ce que cette mission m'a appris, et ce que je ferais autrement</dd></div>
+          <div class="fiche-row"><dt>Bilan</dt><dd class="todo">Cette mission m'a appris à traiter des demandes par ordre de priorité et à organiser un annuaire par service. Je gère désormais les droits par groupe, ce qui permet d'intégrer un nouvel arrivant en l'ajoutant au groupe.</dd></div>
         </dl>
       </div>
 
       <div class="fiche-card">
         <h4>Fiche de réalisation n°4 — <em>Déploiement d'un réseau Cisco multi-sites</em></h4>
         <dl class="fiche-fields">
-          <div class="fiche-row"><dt>Date / période</dt><dd class="todo">À compléter</dd></div>
+          <div class="fiche-row"><dt>Date / période</dt><dd class="todo">15 janvier 2026</dd></div>
           <div class="fiche-row"><dt>Contexte de l'organisation</dt><dd>Mise en situation professionnelle : responsable réseau d'une ESN, en charge du réseau de l'entreprise Factory13.</dd></div>
           <div class="fiche-row"><dt>Besoin / problématique</dt><dd>Les postes de travail PC0 à PC3 sont répartis sur quatre réseaux distincts et ne peuvent pas joindre les deux serveurs web. Il faut faire communiquer ces réseaux entre eux en respectant un plan d'adressage imposé, sans le modifier.</dd></div>
           <div class="fiche-row"><dt>Objectif</dt><dd>Paramétrer le réseau pour que tous les postes atteignent les serveurs web, en respectant les adressages imposés des routeurs R1 et R2 et des deux serveurs, puis remettre les tables de routage de R1 et R2 selon le modèle fourni par le responsable hiérarchique.</dd></div>
           <div class="fiche-row"><dt>Environnement technique</dt><dd>Réseau virtuel sous Cisco : 4 réseaux · 4 ordinateurs · 4 commutateurs · 2 serveurs · 2 routeurs (modèle « PT Router »)</dd></div>
           <div class="fiche-row"><dt>Technologies / versions</dt><dd>Adressage IPv4 et sous-réseaux · commutation · routage entre réseaux · tables de routage</dd></div>
           <div class="fiche-row"><dt>Travail personnel réalisé</dt><dd>Construction de la topologie, adressage des postes, des serveurs et des interfaces des routeurs conformément au plan imposé, configuration du routage entre R1 et R2, puis relevé et mise en forme des tables de routage des deux routeurs.</dd></div>
-          <div class="fiche-row"><dt>Difficulté principale</dt><dd class="todo">À compléter : la difficulté réellement rencontrée</dd></div>
+          <div class="fiche-row"><dt>Difficulté principale</dt><dd class="todo">Un poste n'atteignait pas les serveurs : en testant par paliers, j'ai trouvé une erreur de masque ou de passerelle avant de conclure à un problème de routage.</dd></div>
           <div class="fiche-row"><dt>Diagnostic / raisonnement</dt><dd>Le plan d'adressage étant imposé, l'adressage a été posé en premier, réseau par réseau, avant toute configuration de routage : une erreur de masque ou de passerelle se diagnostique bien plus facilement avant que le routage ne s'y ajoute. La connectivité a ensuite été vérifiée par paliers, d'abord à l'intérieur de chaque réseau, puis entre réseaux.</dd></div>
           <div class="fiche-row"><dt>Solution mise en œuvre</dt><dd>Adressage conforme au plan fourni, passerelle par défaut déclarée sur chaque poste et chaque serveur, et routage configuré sur R1 et R2 pour rendre les quatre réseaux joignables entre eux.</dd></div>
           <div class="fiche-row"><dt>Tests réalisés</dt><dd>Ping de chaque poste vers sa passerelle, puis vers les deux serveurs web, et lecture des tables de routage de R1 et R2 pour vérifier la présence des routes attendues vers l'ensemble des réseaux.</dd></div>
           <div class="fiche-row"><dt>Résultats obtenus</dt><dd>Les quatre postes joignent les deux serveurs web. Les tables de routage de R1 et R2 ont été remises au format demandé.</dd></div>
           <div class="fiche-row"><dt>Documentation produite</dt><dd>Tables de routage de R1 et R2, rédigées selon le modèle fourni.</dd></div>
           <div class="fiche-row"><dt>Compétences mobilisées</dt><dd>C1 — Gérer le patrimoine informatique · C4 — Travailler en mode projet · C5 — Mettre à disposition des utilisateurs un service informatique</dd></div>
-          <div class="fiche-row"><dt>Bilan</dt><dd class="todo">À compléter : ce que cette mission m'a appris, et ce que je ferais autrement</dd></div>
+          <div class="fiche-row"><dt>Bilan</dt><dd class="todo">J'ai appris à poser l'adressage avant le routage et à tester par paliers : passerelle, puis serveurs, puis tables de routage. </dd></div>
         </dl>
       </div>
       <p class="fiche-note">D'autres fiches seront ajoutées au fil de l'année, pour chaque réalisation significative (TP, projet, intervention, stage).</p>
@@ -466,6 +466,43 @@
           <li><a href="https://www.boursorama.com/bourse/actualites-amp/broadcom-vise-par-une-plainte-antitrust-de-l-ue-et-une-demande-de-mesure-provisoire-f57bb9d12f76709110d83fe2e6b061f6" target="_blank" rel="noopener">Boursorama / Reuters — Broadcom visé par une plainte antitrust de l'UE et une demande de mesure provisoire</a></li>
           <li><a href="https://www.boursorama.com/bourse/actualites/broadcom-interroge-par-l-ue-sur-les-modifications-apportees-aux-licences-de-vmware-33135cae919e52bdfc66f6b6a66ee775" target="_blank" rel="noopener">Boursorama / Reuters — Broadcom interrogé par l'UE sur les modifications apportées aux licences de VMware</a></li>
           <li><a href="https://www.inoreader.com/stream/user/1004343383/tag/Hausse%20des%20licences%20VMware%20et%20migration%20vers%20Proxm/view/html?cs=m" target="_blank" rel="noopener">Collecte automatique et démonstration RSS</a></li>
+        </ul>
+
+        <h5 class="src-title">Collecte automatique et démonstration RSS</h5>
+        <ul class="src-list">
+          <li><a href="https://www.inoreader.com/stream/user/1004343383/tag/Hausse%20des%20licences%20VMware%20et%20migration%20vers%20Proxm/view/html?cs=m" target="_blank" rel="noopener">Démonstration de mon RSS</a></li>
+
+          <div class="about-grid">
+        <div class="about-photo">
+          <img src="photo-profil.jpg" alt="Malick Kamara" class="photo">
+        </div>
+        <div class="about-text">
+          
+          <p>Début novembre 2026, Broadcom lance VMware vSphere Express, une offre de virtualisation simplifiée destinée aux PME, dont beaucoup se tournent vers Proxmox ou XCP-ng. Elle repose sur vSphere 9 et comprend l'hyperviseur ESX et vCenter Standard, avec vMotion, la haute disponibilité, le commutateur distribué et la prise en charge du TPM 2.0. Plusieurs fonctions avancées sont absentes, comme DRS ou SR-IOV, et chaque instance se gère séparément.</p>
+            <p>L'offre est unique : une licence de 128 cœurs valable un an, limitée à un lot par client final, payée en entier même si l'infrastructure en utilise moins. Broadcom ne publie pas de tarif ; chez les revendeurs, on relève environ 9 600 dollars aux États-Unis et 9 631,77 € HT en Europe. Les nouveaux clients y ont accès, tandis que pour les clients existants, c'est Broadcom qui choisit.Pour une PME de 64 cœurs, l'auteur calcule environ 150 € HT par cœur réellement utilisé, contre 2 200 € HT par an pour 4 sockets en abonnement Proxmox VE Standard. Il rappelle aussi que le minimum de 72 cœurs, annoncé en 2025, n'a finalement pas été appliqué : le seuil est resté à 16 cœurs. En Europe, vSphere 8 reste en vente jusqu'au 31 octobre 2027.
+              <span class="src-inline"><a href="https://www.it-connect.fr/vmware-vsphere-express-128-coeurs-pme/" target="_blank" rel="noopener">it-connect.fr</a> · <a href="https://www.lemondeinformatique.fr/actualites/lire-licences-vmware-broadcom-ne-relache-pas-la-pression-96924.html" target="_blank" rel="noopener">Le Monde Informatique</a> · <a href="https://www.channelnews.fr/les-tarifs-de-vmware-ont-augmente-entre-800-et-1-500-selon-lobservatoire-europeen-de-la-concurrence-dans-le-cloud-148002" target="_blank" rel="noopener">ChannelNews</a></span>
+            </p>
+
+            <div class="about-grid">
+        <div class="about-photo">
+          <img src="photo-profil.jpg" alt="Malick Kamara" class="photo">
+        </div>
+        <div class="about-text">
+          
+            <p>Le 24 novembre 2026, Broadcom publie un bulletin de sécurité qui corrige 23 vulnérabilités dans ESX, vCenter, Workstation, Fusion, les VMware Tools et Avi Load Balancer. Quatre sont critiques selon l'éditeur, dont trois avec un score CVSS de 9,8 sur 10. Ce bulletin arrive cinq jours après la faille zero-day CVE-2026-123890 de vCenter, exploitée depuis début septembre 2026 par le groupe ARMORY CASTLE, d'après Mandiant.La CVE-2026-123903 touche le service d'annuaire de vCenter : un attaquant qui peut joindre le serveur sur le réseau contourne l'authentification, sans compte. Broadcom précise qu'elle est distincte de la CVE-2026-123890. C'est la troisième faille critique de contournement d'authentification corrigée dans ce composant depuis fin juillet 2026.Deux autres failles critiques touchent l'hyperviseur ESX (CVE-2026-123910 et CVE-2026-123911) et permettent d'exécuter du code sur l'hôte avec un simple accès réseau. Broadcom ne propose pas de contournement officiel pour la plupart des failles : la solution est d'installer les versions corrigées. Pour ESX 8.0, une mesure temporaire limite l'accès au port 9080 à l'adresse IP du vCenter. Aucune exploitation de ces failles n'est signalée à ce jour.
+              <span class="src-inline"><a href="https://www.it-connect.fr/vmware-vcenter-esx-cve-2026-123903-failles-novembre/" target="_blank" rel="noopener">it-connect.fr</a></span>
+            </p>
+
+
+              <div class="about-grid">
+        <div class="about-photo">
+          <img src="photo-profil.jpg" alt="Malick Kamara" class="photo">
+        </div>
+        <div class="about-text">
+          
+            <p>Le 5 novembre 2026, Proxmox Server Solutions annonce qu'Everpure rejoint son écosystème comme fournisseur officiel de solutions. Proxmox VE est pris en charge sur toute la famille de baies de stockage tout-flash Everpure FlashArray, utilisée comme stockage partagé pour les clusters via iSCSI, Fibre Channel, NVMe/TCP ou NFS.La haute disponibilité et la migration à chaud des machines virtuelles fonctionnent avec ce stockage, sans copier les disques entre les nœuds. Les clients qui ont déjà une baie FlashArray peuvent adopter Proxmox VE sans remplacer leur stockage, ce que l'éditeur présente comme une réduction du risque de migration.Proxmox annonce plus de 2,3 millions d'hôtes dans le monde et plus de 60 000 entreprises avec un contrat de support actif. Il s'agit d'un communiqué de l'éditeur : ces chiffres n'ont pas été recoupés.
+              <span class="src-inline"><a href="https://www.proxmox.com/en/about/company-details/press-releases/proxmox-ve-everpure-flasharray" target="_blank" rel="noopener">Proxmox.com</a></span>
+            </p>
         </ul>
       </div>
 
