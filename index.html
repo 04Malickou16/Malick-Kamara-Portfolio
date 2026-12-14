@@ -326,7 +326,7 @@
             <p>Traitement des cinq tickets par ordre de priorité :</p>
             <ol class="ticket-list">
               <li><strong>Ticket 1 — Mise en service (urgent)</strong><br>Installation du rôle AD DS, promotion du serveur en contrôleur de domaine, création du domaine altea.local et configuration du DNS.</li>
-              <li><strong>Ticket 2 — Organisation</strong><br>Création des unités d'organisation RH, IT et Commerce, puis des utilisateurs et des groupes correspondants.</li>
+              <li><strong>Ticket 2 — Organisation</strong><br>Création des unités d'organisation Direction, Technique et Commerce, puis des utilisateurs et des groupes correspondants.</li>
               <li><strong>Ticket 3 — Incident sécurité</strong><br>Sécurisation d'un dossier partagé avec des droits différenciés attribués par groupe, et non par utilisateur.</li>
               <li><strong>Ticket 4 — Politique entreprise</strong><br>Création d'une GPO imposant un mot de passe complexe et le verrouillage automatique de la session.</li>
               <li><strong>Ticket 5 — Support utilisateur</strong><br>Mappage automatique d'un lecteur réseau pour le service commercial.</li>
@@ -334,9 +334,9 @@
           </dd></div>
           <div class="fiche-row"><dt>Difficulté principale</dt><dd class="todo">Appliquer les droits par groupe et non par utilisateur, avec l'héritage désactivé sur le dossier partagé, pour que les autres services n'y accèdent pas.</dd></div>
           <div class="fiche-row"><dt>Diagnostic / raisonnement</dt><dd>Traitement des demandes dans l'ordre de priorité imposé par le client, en commençant par la mise en service, puisque aucun des autres tickets ne peut être traité sans contrôleur de domaine fonctionnel. Les droits sont ensuite attribués à des groupes plutôt qu'à des utilisateurs, afin que l'arrivée d'un nouveau salarié ne demande qu'un ajout au groupe.</dd></div>
-          <div class="fiche-row"><dt>Solution mise en œuvre</dt><dd>Un domaine unique altea.local, un annuaire structuré en unités d'organisation par service, des droits portés par les groupes, et une GPO appliquée au niveau du domaine pour la politique de mot de passe et le verrouillage de session.</dd></div>
+          <div class="fiche-row"><dt>Solution mise en œuvre</dt><dd>Un domaine unique lb.local, un annuaire structuré en unités d'organisation par service, des droits portés par les groupes, et une GPO appliquée au niveau du domaine pour la politique de mot de passe et le verrouillage de session.</dd></div>
           <div class="fiche-row"><dt>Tests réalisés</dt><dd>Ouverture de session d'un compte du domaine depuis le poste client, résolution DNS du domaine, vérification des accès au dossier partagé avec un compte autorisé puis non autorisé, contrôle de l'application de la GPO et vérification de la présence du lecteur réseau mappé à l'ouverture de session.</dd></div>
-          <div class="fiche-row"><dt>Résultats obtenus</dt><dd>Domaine altea.local opérationnel, postes intégrés, droits différenciés effectifs et politique de sécurité appliquée automatiquement à l'ouverture de session.</dd></div>
+          <div class="fiche-row"><dt>Résultats obtenus</dt><dd>Domaine lb.local opérationnel, postes intégrés, droits différenciés effectifs et politique de sécurité appliquée automatiquement à l'ouverture de session.</dd></div>
           <div class="fiche-row"><dt>Documentation produite</dt><dd class="todo">À compléter : procédure de déploiement à ajouter dans la section Documentation</dd></div>
           <div class="fiche-row"><dt>Compétences mobilisées</dt><dd>C1 — Gérer le patrimoine informatique · C2 — Répondre aux incidents et aux demandes d'assistance · C4 — Travailler en mode projet · C5 — Mettre à disposition des utilisateurs un service informatique</dd></div>
           <div class="fiche-row"><dt>Bilan</dt><dd class="todo">Cette mission m'a appris à traiter des demandes par ordre de priorité et à organiser un annuaire par service. Je gère désormais les droits par groupe, ce qui permet d'intégrer un nouvel arrivant en l'ajoutant au groupe.</dd></div>
